@@ -2,6 +2,11 @@
 
 ## Prepare
 
+Install yocto dependencies:
+
+Ubuntu:
+    $ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat xterm
+
 Download repo script:
 
     $ curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > repo
